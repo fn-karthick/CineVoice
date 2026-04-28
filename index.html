@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVoice – Voice Assistant for Movies</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎬 CineVoice</h1>
+
+    <div class="input-group">
+      <input
+        type="text"
+        id="movieInput"
+        placeholder="Say or type a movie name (e.g., Inception)"
+      />
+      <button id="searchBtn">Search</button>
+
+      <div class="mic-group">
+        <button id="micBtn" class="mic-button" title="Click and speak the movie name">
+          🎤
+        </button>
+        <span id="micStatus" class="mic-status">Click the mic to start</span>
+      </div>
+    </div>
+
+    <div id="loading" class="loading hidden">Searching for movie details...</div>
+    <div id="error" class="error hidden"></div>
+
+    <div id="resultCard" class="result-card hidden">
+      <img id="moviePoster" src="" alt="Movie poster" class="poster" />
+      <div class="movie-info">
+        <h2 id="movieTitle"></h2>
+        <p><strong>Year:</strong> <span id="movieYear"></span></p>
+        <p><strong>IMDb Rating:</strong> <span id="movieImdbRating"></span></p>
+        <p><strong>Genre:</strong> <span id="movieGenre"></span></p>
+        <p><strong>Language:</strong> <span id="movieLanguage"></span></p>
+        <p><strong>Actors:</strong> <span id="movieActors"></span></p>
+        <p><strong>Plot:</strong> <span id="moviePlot"></span></p>
+      </div>
+    </div>
+
+    <div class="tts-controls">
+      <button id="speakBtn" class="speak-button">Speak Result</button>
+      <button id="stopBtn" class="stop-button">Stop Speaking</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
